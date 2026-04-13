@@ -1,22 +1,34 @@
 >**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
 
 
-# Project Title
+# Project overview
 
-Describe what your project is about and what it does
+In this project, bikeshare data from three different cities shall be investigated. 
+
+These three cities are: 
+
+- Chicago 
+- New York City 
+- Washington
+
 
 ## Information about how to use your project
 
-This could include:
+Using the language **Python**, you should investigate the data files of the three above mentioned cities.
+The UDACITY * *Introuction to Python* * course describes zhis as:
+
+<In this project, you will make use of Python to explore data related to bike share systems for three major cities in the United States>
+
+The data evaluation includes:
 
 - Step-by-step instructions for installing or setting up your project.
-- Any software dependencies that need to be installed.
-- Instructions and examples for how to use your project, including any helpful code snippets.
-- Common issues and troubleshooting tips
+- ppular time of travel
+- Popular stations and trips.
+
 
 ## Contribution guidelines
 
-If you welcome contributions, provide guidelines on how others can contribute to your project.
+Please if you likeand want to contribute, add further sophisticated data evaluations and use cases.
 
 ## Credits
 
