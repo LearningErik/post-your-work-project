@@ -15,14 +15,14 @@ These three cities are:
 ## Information about how to use your project
 
 Using the language **Python**, you should investigate the data files of the three above mentioned cities.
-The UDACITY * *Introuction to Python* * course describes zhis as:
+The UDACITY * *Introduction to Python* * course describes this as:
 
 <In this project, you will make use of Python to explore data related to bike share systems for three major cities in the United States>
 
 The data evaluation includes:
 
 - Step-by-step instructions for installing or setting up your project.
-- ppular time of travel
+- popular time of travel
 - Popular stations and trips.
 
 
