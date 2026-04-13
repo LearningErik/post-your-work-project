@@ -197,7 +197,7 @@ def display_raw_data(df):
             break
 
     # ----------------------------------------------------------------
-  
+# mainblock of how the program is executed 
 def main():
     while True:
         
