@@ -119,7 +119,8 @@ def station_stats(df):
     count_most_common_route = int(cr.max()) 
     print("The most most common route is {} with count {}: ".format(most_common_route, count_most_common_route))
 
-    
+    delta_time = time.time() - start_time       # Itroduction delta_time for calculation and use in the following
+    print("\nThis took %s seconds." % (delta_timetime))   # original code: 
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
 
