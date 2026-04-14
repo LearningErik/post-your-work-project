@@ -17,23 +17,29 @@ def get_filters():
     """
     print('Hello! Let\'s explore some US bikeshare data!')
     # TO DO: get user input for city (chicago, new york city, washington). HINT: Use a while loop to handle invalid inputs
-         
+
+    # definition of time periods and cities:
+    def_months = ['all', 'january', 'february', 'march', 'april', 'may', 'june']
+    def_days = ['all','monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']
+    def_cities = ['new york city', 'washington', 'chicago']
+
+
     city = input("Hello, would you like to see data for chicago, new york, or washington? ").lower()
-    while city not in ['new york city', 'washington', 'chicago']:
+    while city not in ['def_cities']:
         print("Couldn't interpret city name, please enter it again")
         city = input("Hello, would you like to see data for chicago, new york, or washington? ").lower()  
             
     # TO DO: get user input for month (all, january, february, ... , june)
 #filter_type = ""
     month = input("Which month: all, january, february, march, april, may, june: ").lower()
-    while month not in ['all', 'january', 'february', 'march', 'april', 'may', 'june']:
+    while month not in ['def_months']:
         print("Couldn't interpret valid month, please enter it again: all, january, february, march, april, may, june: ")
         month = input("Which month: all, january, february, march, april, may, june: ").lower()
  
 
     # TO DO: get user input for day of week (all, monday, tuesday, ... sunday)
     day = input("which day: 'all' 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday':").lower()
-    while day not in  ['all','monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday']:
+    while day not in  ['def_days']:
         print("Couldn't interpret valid day, please type in again: mon.-sun.")
         day = input("which day: 'all', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday':").lower()
 
@@ -119,7 +125,8 @@ def station_stats(df):
     count_most_common_route = int(cr.max()) 
     print("The most most common route is {} with count {}: ".format(most_common_route, count_most_common_route))
 
-    
+    delta_time = time.time() - start_time       # Itroduction delta_time for calculation and use in the following
+    print("\nThis took %s seconds." % (delta_timetime))   # original code: 
     print("\nThis took %s seconds." % (time.time() - start_time))
     print('-'*40)
 
